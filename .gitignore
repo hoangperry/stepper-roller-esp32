@@ -1,0 +1,21 @@
+# PlatformIO build
+.pio/
+
+# Secrets — KHÔNG commit (chứa mật khẩu WiFi)
+src/credentials.h
+archive-micropython/secrets.py
+
+# IDE / caches
+.claude/
+.ruff_cache/
+.vscode/
+.idea/
+
+# Firmware binaries
+*.bin
+*.elf
+*.hex
+
+# OS
+.DS_Store
+Thumbs.db
